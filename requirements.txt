@@ -1,4 +1,2 @@
-flask
+﻿flask
 gunicorn
-opencv-python-headless
-numpy
